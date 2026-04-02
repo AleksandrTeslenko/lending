@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <title>FirstJobStep - платформа с уникальными вакансиями для молодежи от лучших работодателей!</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" href="./favicon.ico" sizes="any" type="image/x-icon">
+        <!-- CSS -->
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/carousel.css">
+        <link rel="stylesheet" href="css/slick.css">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.0/css/bootstrap.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+        <!-- jQuery library -->
+        <script src="libs/jquery/jquery-2.1.3.min.js"></script>
+        <!-- JavaScript -->
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.0/js/bootstrap.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.0/umd/popper.min.js"></script>
+        <script type="text/javascript" src="js/jquery.touchSwipe.min.js"></script>
+        <script type="text/javascript" src="js/slick.min.js"></script>
+    </head>
+    <body>
+        <div class="topblock">
+            <div class="container firstblock">
+                <a href=""><img src="img/logotip1.png" width="33" height="48" class="fl_l"></a>
+                <a href="https://vk.com" class="soc_btn_footer_vk" target="_blank"><img src="img/vk2.png" width="50" height="50"></a>
+                <a href="https://www.instagram.com" class="soc_btn_footer_inst" target="_blank"><img src="img/inst2.png" width="50" height="50"></a>
+                <a href="https://web.telegram.org/a/" class="soc_btn_footer_telegr" target="_blank"><img src="img/telegr.png" width="50" height="50"></a>
+            </div>
+            <div class="container secondblock">
+                <div class="col-md-3 left">
+                    <span>НАЖМИ. ВЫБЕРИ. ДЕЙСТВУЙ.</span>
+                </div>
+                <div class="col-md-12 right mb5">
+                    <div class="col-md-6 right">
+                        <span class="text_center">FirstJobStep — платформа с уникальными вакансиями для молодежи от лучших работодателей!</span>
+                    </div>
+                </div>
+                <div class="col-md-12 right">
+                    <div class="col-md-3 right">
+                        <button  type="button" class="top_faq_btn" data-toggle="modal" data-target="#faq_modal">Что это такое?</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- The Modal Video -->
+        <div class="modal fade" id="faq_modal">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-body">
+                        <video  controls="controls" autoplay="autoplay"><source src="media/cloud.mp4"></video>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="segment_block">
+            <div class="container" id="segment2">
+                <span class="lend_label"><label>Сегменты</label></span>
+                <div class="col-md-12">
+                    <div class="col-md-3 segment_block_item segm_it_1">
+                        <div class="segm_it_hov segm_it_1_hov"><span>Карьера как правило начинается со стажировки, поэтому действуй!</span></div>
+                        <img src="img/segments_img/1.png" width="100%" height="">
+                    </div>
+                    <div class="col-md-3 segment_block_item segm_it_2">
+                        <div class="segm_it_hov segm_it_2_hov">Начни работать, пока не поздно, даже если у тебя не хватает опыта. Это старт твоей карьеры!</div>
+                        <img src="img/segments_img/2.png" width="100%" height="">
+                    </div>
+                    <div class="col-md-3 segment_block_item segm_it_3">
+                        <div class="segm_it_hov segm_it_3_hov">У тебя много опыта, но ты все ещё не работаешь на должности мечты? Мы поможем ее найти!</div>
+                        <img src="img/segments_img/3.png" width="100%" height="">
+                    </div>
+                    <div class="col-md-3 segment_block_item segm_it_4">
+                        <div class="segm_it_hov segm_it_4_hov">Это площадка, где можно овладеть навыками, которые будут полезны для построения твоей карьеры</div>
+                        <img src="img/segments_img/4.png" width="100%" height="">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="segment_block" id="segm_mob_glob">
+            <div class="container" id="segm_mob">
+                <p class="lend_label">
+                    <label>Сегменты</label>
+                    <button type="button" class="prev" id="prev_segm"><img src="img/prev3.png" width="100%" height="100%"></button>
+                    <button type="button" class="next" id="next_segm"><img src="img/next3.png" width="100%" height="100%"></button>
+                </p>
+                <div id="carousel_segm_mobs" class="carousel slide" data-ride="carousel"  data-interval="false">
+                    <div class="carousel-inner segments row w-100 mx-auto" role="listbox">
+                        <div class="carousel-item segments segm_it_1 col-12 col-sm-6 col-md-4 col-lg-3 active" atr_hov="segm_it_1">
+                            <div class="segm_it_hov segm_it_1_hov">Карьера как правило начинается со стажировки, поэтому действуй!</div>
+                            <img src="img/segments_img/1.png" class="img-fluid mx-auto d-block" alt="img1">
+                        </div>
+                        <div class="carousel-item segments segm_it_2 col-12 col-sm-6 col-md-4 col-lg-3" atr_hov="segm_it_2">
+                            <div class="segm_it_hov segm_it_2_hov">Начни работать, пока не поздно, даже если у тебя не хватает опыта.<br>Это старт твоей карьеры!</div>
+                            <img src="img/segments_img/2.png" class="img-fluid mx-auto d-block" alt="img2">
+                        </div>
+                        <div class="carousel-item segments segm_it_3 col-12 col-sm-6 col-md-4 col-lg-3" atr_hov="segm_it_3">
+                            <div class="segm_it_hov segm_it_3_hov">У тебя много опыта, но ты все ещё не работаешь на должности мечты? Мы поможем ее найти!</div>
+                            <img src="img/segments_img/3.png" class="img-fluid mx-auto d-block" alt="img3">
+                        </div>
+                        <div class="carousel-item segments segm_it_4 col-12 col-sm-6 col-md-4 col-lg-3" atr_hov="segm_it_4">
+                            <div class="segm_it_hov segm_it_4_hov">Это площадка, где можно овладеть навыками, которые будут полезны для построения твоей карьеры</div>
+                            <img src="img/segments_img/4.png" class="img-fluid mx-auto d-block" alt="img4">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container" id="about" >
+            <p class="lend_label">
+                <label>О нас</label>
+            </p>
+            <div class="col-md-12">
+                <div class="col-md-6">
+                    <img src="img/about.png" class="img-fluid" alt="img1">
+                </div>
+                <div class="col-md-6 description">
+                    <div >
+                        <p class="text_about">Платформа «FirstJobStep» создана для содействия молодежи в построении своего карьерного пути.</p>
+                        <p class="text_about">Мы сотрудничаем с различными компаниями, государственными органами, карьерными центрами, а также администрацией и органами студенческого самоуправления образовательных учреждений Москвы. Подбираем уникальные вакансии с прозрачными условиями труда и помогаем начать свой карьерный путь!
+                        <p class="text_about">Организаторами проекта выступает Общественная палата города Москвы, Ассоциация студентов и студенческих объединений Москвы при поддержке Комитета общественных связей и молодежной политики города Москвы</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container" id="partners">
+            <p class="lend_label">
+                <label>Партнёры</label>
+                <button type="button" class="prev" id="prev_partn" ><img src="img/prev2.png" width="100%" height="100%"></button>
+                <button type="button" class="next" id="next_partn" ><img src="img/next2.png" width="100%" height="100%"></button>
+            </p>
+
+            <div id="carousel_partners_slick_slider" class="carousel_partners_slick_slider">
+                <div class="slider_item">
+                    <img src="img/partners/partn1.png" alt="img1">
+                </div>
+                <div class="slider_item">
+                    <img src="img/partners/partn2.png" alt="img2">
+                </div>
+                <div class="slider_item">
+                    <img src="img/partners/partn3.png" alt="img3">
+                </div>
+                <div class="slider_item">
+                    <img src="img/partners/partn4.png" alt="img4">
+                </div>
+                <div class="slider_item">
+                    <img src="img/partners/partn5.png" alt="img5">
+                </div>
+                <div class="slider_item">
+                    <img src="img/partners/partn6.png" alt="img6">
+                </div>
+                <div class="slider_item">
+                    <img src="img/partners/partn7.png" alt="img7">
+                </div>
+                <div class="slider_item">
+                    <img src="img/partners/partn8.png" alt="img8">
+                </div>
+                <div class="slider_item">
+                    <img src="img/partners/partn9.png" alt="img9">
+                </div>
+                <div class="slider_item">
+                    <img src="img/partners/partn10.png" alt="img10">
+                </div>
+                <div class="slider_item">
+                    <img src="img/partners/partn11.png" alt="img11">
+                </div>
+            </div>
+
+        </div>
+
+        <div class="container" id="partners_2" >
+            <p class="lend_label">
+                <label>Организаторы</label>
+                <button type="button" class="prev" id="prev_partn_2"><img src="img/prev2.png" width="100%" height="100%"></button>
+                <button type="button" class="next" id="next_partn_2"><img src="img/next2.png" width="100%" height="100%"></button>
+            </p>
+            <div id="carousel_partners_2_slick_slider" class="carousel_partners_slick_slider">
+                <div class="slider_item">
+                    <img src="img/org/org3.png" alt="org1">
+                </div>
+                <div class="slider_item">
+                    <img src="img/org/org2.png" alt="org2">
+                </div>
+                <div class="slider_item">
+                    <img src="img/org/org1.png" alt="org3">
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer mobile">
+            <div class="container">
+                <a href=""><img src="img/logotip1.png" width="33" height="48" class="fl_l"></a>
+                <div>
+                    <a href="https://web.telegram.org/a/" class="soc_btn_footer_telegr" target="_blank"><img src="img/telegr.png" width="50" height="50"></a>
+                    <a href="https://www.instagram.com" class="soc_btn_footer_inst" target="_blank"><img src="img/inst2.png" width="50" height="50"></a>
+                    <a href="https://vk.com" class="soc_btn_footer_vk" target="_blank"><img src="img/vk2.png" width="50" height="50"></a>
+                </div>
+            </div>
+        </footer>
+
+    </body>
+</html>
+
+<script src="js/scripts.js"></script>
